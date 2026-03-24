@@ -205,15 +205,28 @@ export function Hero() {
         transition={{ delay: 1.0, duration: 0.8 }}
       >
         <div className="flex flex-row flex-wrap items-center gap-x-12 gap-y-6">
-          <Link
-            href={portfolioData.hero.cta[0].href}
-            className="group inline-flex items-center text-[var(--text)] font-body font-medium text-lg hover:text-[var(--accent)] transition-colors relative pb-1"
-          >
-            <span className="relative z-10">
-              {portfolioData.hero.cta[0].label} ↓
-            </span>
-            <span className="absolute bottom-0 left-0 w-full h-[1px] bg-transparent group-hover:bg-[var(--accent)] transition-colors duration-300"></span>
-          </Link>
+          {portfolioData.hero.cta.map((cta) =>
+            cta.download ? (
+              <a
+                key={cta.label}
+                href={cta.href}
+                download
+                className="group inline-flex items-center text-[var(--text)] font-body font-medium text-lg hover:text-[var(--accent)] transition-colors relative pb-1"
+              >
+                <span className="relative z-10">{cta.label} ↓</span>
+                <span className="absolute bottom-0 left-0 w-full h-[1px] bg-transparent group-hover:bg-[var(--accent)] transition-colors duration-300"></span>
+              </a>
+            ) : (
+              <Link
+                key={cta.label}
+                href={cta.href}
+                className="group inline-flex items-center text-[var(--text)] font-body font-medium text-lg hover:text-[var(--accent)] transition-colors relative pb-1"
+              >
+                <span className="relative z-10">{cta.label} ↓</span>
+                <span className="absolute bottom-0 left-0 w-full h-[1px] bg-transparent group-hover:bg-[var(--accent)] transition-colors duration-300"></span>
+              </Link>
+            ),
+          )}
 
           <div className="flex flex-row items-center gap-2">
             <SocialIcon 

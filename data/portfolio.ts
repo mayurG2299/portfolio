@@ -21,7 +21,7 @@ export type Portfolio = {
   hero: {
     headline: string;
     subheadline: string;
-    cta: Array<{ label: string; href: string; primary?: boolean }>;
+    cta: Array<{ label: string; href: string; primary?: boolean; download?: boolean }>;
   };
   skills: {
     print: boolean;
@@ -103,7 +103,7 @@ export const portfolioData: Portfolio = {
     subheadline: "Senior Software Engineer specializing in backend systems and full-stack delivery.",
     cta: [
       { label: "View Projects", href: "#projects", primary: true },
-      { label: "Download Resume", href: "/resume.pdf", primary: false },
+      { label: "Download Resume", href: "/api/resume", primary: false, download: true },
     ],
   },
   skills: {
