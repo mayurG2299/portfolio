@@ -246,6 +246,34 @@ export const resume = {
       },
       {
         print: false,
+        name: "Asad Farooqi — Portfolio",
+        featured: false,
+        tags: "HTML · CSS · JavaScript · Vercel Serverless Functions",
+        github: "https://github.com/mayurG2299/asad-portfolio",
+        dockerHub: null,
+        bullets: [
+          {
+            print: true,
+            text: "Single-page portfolio for a video editor client who has worked with Zee5, Fitpage, and Tellychakkar. Includes a hero, bio, skills and client logo carousels, and a 30+ Instagram reel showcase with hover to preview and click to play video.",
+          },
+        ],
+      },
+      {
+        print: false,
+        name: "Guess the Songs",
+        featured: false,
+        tags: "Node.js · Express · Socket.io · React · Vite · Spotify API · YouTube API",
+        github: "https://github.com/mayurG2299/guessTheSongs",
+        dockerHub: null,
+        bullets: [
+          {
+            print: true,
+            text: "Real-time multiplayer music-guessing game over Socket.io with room-based matchmaking, host controls, and seamless reconnect handling. Players can connect their own Spotify or YouTube for a personalized track pool, or choose curated packs like Bollywood decades, Punjabi, Tamil, and Telugu hits, or K-Pop, with genre, language, region, year, and artist filters. Rounds, timer, and difficulty are all configurable, with ranked scoring for the fastest correct guesses.",
+          },
+        ],
+      },
+      {
+        print: false,
         name: "Identity Verification using Blockchain",
         featured: false,
         tags: null,

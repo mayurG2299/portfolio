@@ -49,10 +49,12 @@ export type Portfolio = {
     items: Array<{
       id: string;
       print: boolean;
+      category: "games" | "client-work" | "saas" | "open-source";
       name: string;
       featured: boolean;
       tags: string | null;
       github: string | null;
+      showGithub: boolean;
       dockerHub: string | null;
       live?: string | null;
       highlight: string;
@@ -320,10 +322,12 @@ export const portfolioData: Portfolio = {
       {
         id: "s3-portal",
         print: true,
+        category: "open-source",
         name: "S3 Portal",
         featured: true,
         tags: "Next.js 14 · TypeScript · PostgreSQL · Prisma · AWS S3 · Docker · NextAuth · AES-256-GCM",
         github: "https://github.com/mayurG2299/s3-portal",
+        showGithub: false,
         dockerHub: "https://hub.docker.com/r/may99/s3-portal",
         live: null,
         highlight: "Production-grade, self-hosted S3 file management portal for teams.",
@@ -335,12 +339,64 @@ export const portfolioData: Portfolio = {
         ],
       },
       {
+        id: "asad-portfolio",
+        print: true,
+        category: "client-work",
+        name: "Asad Farooqi — Portfolio",
+        featured: false,
+        tags: "HTML · CSS · JavaScript · Vercel Serverless Functions",
+        github: "https://github.com/mayurG2299/asad-portfolio",
+        showGithub: false,
+        dockerHub: null,
+        live: "https://asad-portfolio-nu.vercel.app/",
+        highlight: "Client portfolio site built for Mumbai-based video editor Asad Farooqi.",
+        bullets: [
+          {
+            print: true,
+            text: "Single-page portfolio for a video editor client who has worked with Zee5, Fitpage, and Tellychakkar. Includes a hero intro, bio, a skills carousel for Premiere Pro, Final Cut Pro, and After Effects, and a client logos carousel, all with scroll animations.",
+          },
+          {
+            print: true,
+            text: "Portfolio grid showing 30+ Instagram reels with hover to preview and click to play video.",
+          },
+        ],
+      },
+      {
+        id: "guess-the-songs",
+        print: true,
+        category: "games",
+        name: "Guess the Songs",
+        featured: false,
+        tags: "Node.js · Express · Socket.io · React · Vite · Spotify API · YouTube API",
+        github: "https://github.com/mayurG2299/guessTheSongs",
+        showGithub: false,
+        dockerHub: null,
+        live: "https://guessthesong.ghaadi.in/",
+        highlight: "Real-time multiplayer music-guessing game with room-based matchmaking.",
+        bullets: [
+          {
+            print: true,
+            text: "Real-time multiplayer rooms with host controls and seamless reconnect handling. If you drop your connection mid-game, you can rejoin without losing your spot.",
+          },
+          {
+            print: true,
+            text: "Each player can connect their own Spotify or YouTube account so the round pool reflects their taste, or skip and pick from curated packs like Bollywood decades, Punjabi, Tamil, Telugu, and Marathi hits, K-Pop, Hip-Hop, and Classic Rock. Filters let you narrow by genre, language, region, year range, and artist.",
+          },
+          {
+            print: true,
+            text: "Rounds, timer, and difficulty are all configurable, with ranked scoring for the fastest correct guesses.",
+          },
+        ],
+      },
+      {
         id: "identity-verification",
         print: false,
+        category: "open-source",
         name: "Identity Verification using Blockchain",
         featured: false,
         tags: null,
         github: null,
+        showGithub: false,
         dockerHub: null,
         live: null,
         highlight: "Decentralized identity verification system on blockchain.",
@@ -354,10 +410,12 @@ export const portfolioData: Portfolio = {
       {
         id: "chatbot-admission",
         print: false,
+        category: "open-source",
         name: "Chatbot for College Admission Process",
         featured: false,
         tags: null,
         github: null,
+        showGithub: false,
         dockerHub: null,
         live: null,
         highlight: "Rule-based chatbot guiding users through admission queries.",
@@ -371,10 +429,12 @@ export const portfolioData: Portfolio = {
       {
         id: "canteen-order",
         print: false,
+        category: "open-source",
         name: "Canteen Order System",
         featured: false,
         tags: null,
         github: null,
+        showGithub: false,
         dockerHub: null,
         live: null,
         highlight: "Web-based canteen ordering platform for students to pre-order meals.",
