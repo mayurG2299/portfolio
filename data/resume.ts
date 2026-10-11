@@ -5,7 +5,7 @@ export const resume = {
   },
   summary: {
     print: true,
-    text: `Senior Software Engineer with 6+ years of experience building high-traffic, production-grade systems with full ownership from architecture to deployment. Currently the primary developer on Namify at Radix, building LLM-driven product features and an automated testing platform from scratch. Deep backend expertise in Node.js, NestJS, TypeScript, AWS, and PostgreSQL, with full-stack delivery in Nuxt, Vue, React, and Next.js.`,
+    text: `Senior Software Engineer with 6+ years of experience building high-traffic, production-grade systems with full ownership from architecture to deployment. Currently the primary developer on Namify at Radix, building LLM-driven product features and test automation that helps the team ship faster. Deep backend expertise in Node.js, NestJS, TypeScript, AWS, and PostgreSQL, with full-stack delivery in Nuxt, Vue, React, and Next.js.`,
   },
   name: "Mayur Subhash Ghadi",
   title: "Senior Software Engineer",
@@ -86,7 +86,7 @@ export const resume = {
               },
               {
                 print: true,
-                text: "Designed and built the product's automated testing platform from scratch (Node.js, Playwright): browser-driven, regression-baselined and scored on three independent quality dimensions. It now runs core and regression checks without human intervention before each release.",
+                text: "Building browser-based test automation (Node.js, Playwright) to help the team ship faster, with regression baselines and quality scored on three independent dimensions. Core and regression checks now run without human intervention.",
               },
               {
                 print: true,
