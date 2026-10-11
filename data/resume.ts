@@ -282,20 +282,6 @@ export const resume = {
     items: [
       {
         print: true,
-        name: "Where My Ward's Money Goes — CREATE 2026 Hackathon, 3rd Place",
-        featured: true,
-        tags: "Nuxt 4 · Netlify · Civic tech",
-        github: null,
-        dockerHub: null,
-        bullets: [
-          {
-            print: true,
-            text: "Builder on a team of 5 at Radix's internal hackathon. A civic app that shows Mumbai residents how their ward's budget was spent, covering all 24 BMC wards, with a resident forum, petitions and one-tap RTI requests. Built and shipped in one day.",
-          },
-        ],
-      },
-      {
-        print: true,
         name: "S3 Portal",
         featured: true,
         tags: "Next.js 14 · TypeScript · PostgreSQL · Prisma · AWS S3 · Docker · NextAuth · AES-256-GCM",

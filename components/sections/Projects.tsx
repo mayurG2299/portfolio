@@ -9,7 +9,7 @@ import Link from "next/link";
 type Project = {
   id: string;
   print: boolean;
-  category: "games" | "client-work" | "saas" | "open-source" | "hackathons";
+  category: "games" | "client-work" | "saas" | "open-source";
   name: string;
   featured: boolean;
   tags: string | null;
@@ -21,14 +21,13 @@ type Project = {
   bullets: Array<{ print: boolean; text: string }>;
 };
 
-const CATEGORY_ORDER: Project["category"][] = ["hackathons", "open-source", "games", "client-work", "saas"];
+const CATEGORY_ORDER: Project["category"][] = ["open-source", "games", "client-work", "saas"];
 
 const CATEGORY_LABELS: Record<Project["category"], string> = {
   games: "Games",
   "client-work": "Portfolio & Client Work",
   saas: "Personal SaaS",
   "open-source": "Personal Open Source",
-  hackathons: "Hackathons",
 };
 
 const LIVE_LINK_LABELS: Record<Project["category"], string> = {
@@ -36,7 +35,6 @@ const LIVE_LINK_LABELS: Record<Project["category"], string> = {
   "client-work": "Visit",
   saas: "Try it",
   "open-source": "Visit",
-  hackathons: "Visit",
 };
 
 function ProjectCard({ project }: { project: Project }) {

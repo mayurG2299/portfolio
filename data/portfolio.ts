@@ -49,7 +49,7 @@ export type Portfolio = {
     items: Array<{
       id: string;
       print: boolean;
-      category: "games" | "client-work" | "saas" | "open-source" | "hackathons";
+      category: "games" | "client-work" | "saas" | "open-source";
       name: string;
       featured: boolean;
       tags: string | null;
@@ -370,25 +370,6 @@ export const portfolioData: Portfolio = {
   projects: {
     print: true,
     items: [
-      {
-        id: "create-2026-hackathon",
-        print: true,
-        category: "hackathons",
-        name: "Where My Ward's Money Goes — CREATE 2026 Hackathon, 3rd Place",
-        featured: true,
-        tags: "Nuxt 4 · Netlify · Civic tech",
-        github: null,
-        showGithub: false,
-        dockerHub: null,
-        live: null,
-        highlight: "3rd place at CREATE 2026, Radix's internal hackathon. Mumbai ward budgets made understandable and actionable.",
-        bullets: [
-          {
-            print: true,
-            text: "Builder on a team of 5 at Radix's internal hackathon. A civic app that shows Mumbai residents how their ward's budget was spent, covering all 24 BMC wards, with a resident forum, petitions and one-tap RTI requests. Built and shipped in one day.",
-          },
-        ],
-      },
       {
         id: "s3-portal",
         print: true,
