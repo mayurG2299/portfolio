@@ -191,7 +191,7 @@ export const resume = {
               },
               {
                 print: true,
-                text: "Prototyped AI-powered features for IndiaRunning at an internal hackathon, targeting 10k+ users.",
+                text: "Built an AI-powered version of Fitpage at an internal hackathon, including a RAG-based chatbot grounded in fitness context.",
               },
               {
                 print: true,
