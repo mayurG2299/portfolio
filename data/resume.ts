@@ -5,7 +5,7 @@ export const resume = {
   },
   summary: {
     print: true,
-    text: `Senior Software Engineer with 6+ years of experience and a backend specialization in high-traffic, production-grade systems with full ownership from architecture to deployment. Deep expertise in Node.js, NestJS, TypeScript, AWS, and PostgreSQL. Also experienced with React and Next.js for full-stack delivery.`,
+    text: `Senior Software Engineer with 6+ years of experience building high-traffic, production-grade systems with full ownership from architecture to deployment. Currently the primary developer on Namify at Radix, building LLM-driven product features and an automated testing platform from scratch. Deep backend expertise in Node.js, NestJS, TypeScript, AWS, and PostgreSQL, with full-stack delivery in Nuxt, Vue, React, and Next.js.`,
   },
   name: "Mayur Subhash Ghadi",
   title: "Senior Software Engineer",
@@ -20,13 +20,23 @@ export const resume = {
   skills: {
     print: true,
     items: [
-      { print: true, category: "Languages", items: "JavaScript, TypeScript" },
+      { print: true, category: "Languages", items: "JavaScript, TypeScript, Python, PHP" },
+      {
+        print: true,
+        category: "AI & LLM",
+        items: "LLM application design, OpenAI API, MCP / ChatGPT Apps SDK",
+      },
       {
         print: true,
         category: "Backend",
-        items: "Node.js, NestJS, Express.js, Serverless Framework, REST APIs",
+        items: "Node.js, NestJS, Express.js, Laravel, Serverless Framework, REST APIs",
       },
-      { print: true, category: "Frontend", items: "React.js, Next.js, Ext JS" },
+      { print: true, category: "Frontend", items: "React.js, Next.js, Nuxt, Vue 3, Ext JS" },
+      {
+        print: true,
+        category: "Testing",
+        items: "Playwright, test automation, regression baselines",
+      },
       {
         print: true,
         category: "Databases",
@@ -36,12 +46,12 @@ export const resume = {
         print: true,
         category: "Cloud & Infra",
         items:
-          "AWS (Lambda, S3, EC2), CI/CD (Bitbucket Pipelines), Monorepo, Docker",
+          "AWS (Lambda, S3, EC2), Linux, nginx, PM2, Netlify, CI/CD (Bitbucket Pipelines), Monorepo, Docker",
       },
       {
         print: true,
         category: "Observability",
-        items: "SigNoz, Sentry, AppOptics",
+        items: "SigNoz, Sentry, AppOptics, BetterStack",
       },
       {
         print: true,
@@ -56,14 +66,54 @@ export const resume = {
     items: [
       {
         print: true,
+        company: "Radix",
+        location: "Mumbai (Hybrid)",
+        totalDates: "Jun 2026 – Present",
+        roles: [
+          {
+            print: true,
+            title: "Senior Specialist – Software Development Engineer",
+            dates: "Jun 2026 – Present",
+            stack: "Nuxt · Vue 3 · TypeScript · React · Node.js · Laravel · Python · Playwright · OpenAI API · MCP / ChatGPT Apps SDK",
+            bullets: [
+              {
+                print: true,
+                text: "Primary developer on Namify, Radix's AI naming and domain search product (web + ChatGPT app). Rebuilt its AI domain search as an LLM-driven pipeline that understands a business and recommends names and domain extensions that genuinely fit it.",
+              },
+              {
+                print: true,
+                text: "Built a rapid domain search that lets users quickly check everything about the domains they have in mind across 300+ TLDs, from availability to live pricing.",
+              },
+              {
+                print: true,
+                text: "Designed and built the product's automated testing platform from scratch (Node.js, Playwright): browser-driven, regression-baselined and scored on three independent quality dimensions. It now runs core and regression checks without human intervention before each release.",
+              },
+              {
+                print: true,
+                text: "Working on the next release of the Namify ChatGPT app (MCP, React), which brings domain search, pricing and checkout into ChatGPT.",
+              },
+              {
+                print: true,
+                text: "Working on site-wide performance and reliability: improving page speed through server-side caching, resolving production incidents from root cause, and implementing monitoring (error tracking, uptime, health checks) across all services.",
+              },
+              {
+                print: true,
+                text: "Implemented the 2026 website redesign across desktop and mobile, verifying every change on phone, tablet and desktop sizes before release.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        print: true,
         company: "Fitpage (IndiaRunning)",
         location: "Mumbai",
-        totalDates: "Jun 2024 – Present",
+        totalDates: "Jun 2024 – Jun 2026",
         roles: [
           {
             print: true,
             title: "Pod Co-Lead — IndiaRunning",
-            dates: "Oct 2025 – Present",
+            dates: "Oct 2025 – Jun 2026",
             stack: null,
             bullets: [
               {
@@ -230,6 +280,20 @@ export const resume = {
   projects: {
     print: true,
     items: [
+      {
+        print: true,
+        name: "Where My Ward's Money Goes — CREATE 2026 Hackathon, 3rd Place",
+        featured: true,
+        tags: "Nuxt 4 · Netlify · Civic tech",
+        github: null,
+        dockerHub: null,
+        bullets: [
+          {
+            print: true,
+            text: "Builder on a team of 5 at Radix's internal hackathon. A civic app that shows Mumbai residents how their ward's budget was spent, covering all 24 BMC wards, with a resident forum, petitions and one-tap RTI requests. Built and shipped in one day.",
+          },
+        ],
+      },
       {
         print: true,
         name: "S3 Portal",
